@@ -19,7 +19,7 @@ A modular, OOP-based risk management dashboard built with Python. It fetches liv
 
 1. Clone the repository:
 ```bash
-git clone [https://github.com/Jan-Proj/Systematic-Risk-Dashboard.git](https://github.com/Jan-Proj/Systematic-Risk-Dashboard.git)
+git clone https://github.com/Jan-Proj/Systematic-Risk-Dashboard.git
 ```
 
 2. Activate a virtual environment:
